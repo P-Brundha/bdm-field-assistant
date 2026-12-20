@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BDM Field Assistant
 
 A local Streamlit application for outlet review, beat planning, structured visits, follow-ups, prioritization and management reporting using the supplied CSV datasets.
@@ -92,3 +93,7 @@ This repository is a working local MVP/prototype. Feasible local features are im
 - `visit-log.csv`: historical BDM/outlet visit records and optional notes/duration.
 - `bdms.csv`: BDM master and territory label.
 - SQLite: application-owned plans, visits, checklist responses and follow-ups.
+=======
+# bdm-field-assistant
+A BDM-first field management platform for retail outlet prioritization, billing analytics, beat planning, visit tracking, GPS-based location verification, and business performance monitoring using Python, Streamlit, Pandas, Plotly, and SQLite.
+>>>>>>> d9e42bc1396b593eb4d8b20e7039f5b694510bef
