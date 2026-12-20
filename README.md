@@ -97,3 +97,18 @@ This repository is a working local MVP/prototype. Feasible local features are im
 # bdm-field-assistant
 A BDM-first field management platform for retail outlet prioritization, billing analytics, beat planning, visit tracking, GPS-based location verification, and business performance monitoring using Python, Streamlit, Pandas, Plotly, and SQLite.
 >>>>>>> d9e42bc1396b593eb4d8b20e7039f5b694510bef
+## Live Demo
+
+Try the application here:
+
+https://bdm-field-assistant-c5appppozxecjpgasnhzm7qg.streamlit.app/
+
+## Run Locally
+
+git clone https://github.com/P-Brundha/bdm-field-assistant.git
+
+cd bdm-field-assistant
+
+pip install -r requirements.txt
+
+streamlit run app.py
